@@ -1,0 +1,4 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,inference_seconds
+Majority baseline,0.503,0.2515,0.5,0.3347,0.0004
+TF-IDF + LR,0.9025,0.9025,0.9025,0.9025,0.6454
+DistilBERT,0.8915,0.8924,0.8916,0.8915,31.3841

@@ -1,0 +1,11 @@
+datasets==4.8.5
+transformers==5.22.1
+scikit-learn==1.6.1
+# Observed torch version: 2.14.1+cu130; use a compatible PyTorch build for your hardware.
+torch==2.14.1
+numpy
+pandas
+matplotlib
+seaborn
+ipython
+jupyter

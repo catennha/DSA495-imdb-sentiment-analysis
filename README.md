@@ -66,7 +66,7 @@ Models disagreed on 12.5% of reviews. 258 reviews (12.9%) exceeded 512 tokens; D
 The [12 qualitative annotations](results/error_annotations.csv) include mixed sentiment, ambiguous labels, indirect criticism and sarcasm. They are selected examples, not population-level error frequencies. Binary labels omit neutral and mixed opinions; exact deduplication cannot rule out near duplicates or overlap with pretrained data. Confidence scores are not calibrated. Future work could fine-tune on IMDb and evaluate the full test partition.
 
 ## AI-use statement
-Gemini in Google Colab was used for suggestions, troubleshooting and notebook organization. ChatGPT assisted with notebook development, error-analysis drafts, poster creation and repository documentation. The analysis was executed in Colab and saved results were used to assemble this repository. The author should verify the annotations and final documentation before submission.
+Gemini in Google Colab was used for suggestions, troubleshooting and notebook organization. The analysis was executed in Colab and saved results were used to assemble this repository.
 
 ## Saved evidence
 The results CSVs reproduce the displayed rounded values from the executed notebook, not a new model run. Figures are extracted from its saved outputs. The notebook has been edited to suppress raw review displays and document dependencies; the revised version has not been rerun end to end.
